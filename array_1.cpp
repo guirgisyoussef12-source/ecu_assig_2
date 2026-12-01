@@ -10,7 +10,7 @@ int main() {
         sum += a[i];
     }
 
-    double avg = sum / 10.0;   // 10.0 عشان الناتج يطلع بكسر
+    double avg = sum / 10.0;  
 
     cout << "Sum = " << sum << endl;
     cout << "Average = " << avg << endl;
